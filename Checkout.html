@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Checkout | FitFemme Gear</title>
+
+  <link rel="stylesheet" href="global.css" />
+  <link rel="stylesheet" href="checkout.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header"><div class="container"><h1>Checkout</h1></div></header>
+
+  <!-- Nav -->
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+
+  <!-- Main checkout layout:
+       - Summary populated by checkout.js from cart in localStorage
+       - Shipping form collects user info and finalizes the order -->
+  <main class="checkout-main container" id="checkout-page">
+
+    <section class="summary" aria-labelledby="summary-title">
+      <h2 id="summary-title">Order Summary</h2>
+      <p>Subtotal: $<span id="co-sub">0.00</span></p>
+      <p>Tax (15%): $<span id="co-tax">0.00</span></p>
+      <p><strong>Total: $<span id="co-total">0.00</span></strong></p>
+    </section>
+
+    <section class="shipping-form" aria-labelledby="ship-title">
+      <h2 id="ship-title">Shipping Details</h2>
+      <form id="shipping-form">
+        <label for="ship-name">Full Name</label>
+        <input id="ship-name" name="name" type="text" required>
+
+        <label for="ship-address">Address</label>
+        <input id="ship-address" name="address" type="text" required>
+
+        <label for="ship-amount">Amount</label>
+        <input id="ship-amount" name="amount" type="number" step="0.01" required>
+
+        <div>
+          <button type="submit" class="confirm">Confirm & Pay</button>
+          <button type="reset" class="cancel">Cancel</button>
+        </div>
+
+        <div style="margin-top:12px;">
+          <button type="button" onclick="location.href='cart.html'">Clear All</button>
+          <button type="button" onclick="location.href='invoice.html'">Invoice (Preview)</button>
+        </div>
+      </form>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer"><div class="container"><p>&copy; 2025 FitFemme Gear</p></div></footer>
+
+  <script src="checkout.js"></script>
+</body>
+</html>

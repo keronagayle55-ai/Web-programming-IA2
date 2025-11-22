@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Invoice | FitFemme Gear</title>
+
+  
+  <link rel="stylesheet" href="invoice.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header"><div class="container"><h1>FitFemme Gear - Invoice</h1></div></header>
+
+  <!-- Nav -->
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+
+  <!-- Invoice container:
+       - invoice.js loads the saved order and populates rows & totals -->
+  <main class="container invoice-container" id="invoice-root">
+    <section class="invoice-header">
+      <h2>Order Invoice</h2>
+      <p><strong>Date:</strong> <span id="date"></span></p>
+      <p><strong>Invoice #:</strong> <span id="invoice-no">INV-2025-001</span></p>
+    </section>
+
+    <section class="customer-info">
+      <h3>Customer Information</h3>
+      <p><strong>Name:</strong> <span id="cust-name"></span></p>
+      <p><strong>Address:</strong> <span id="cust-address"></span></p>
+      <p><strong>Email:</strong> <span id="cust-email">2305771@utech.edu.jm</span></p>
+    </section>
+
+    <section class="invoice-table">
+      <table aria-label="Invoice items">
+        <thead><tr><th>Product</th><th>Price ($)</th><th>Qty</th><th>Subtotal ($)</th></tr></thead>
+        <tbody id="invoice-body"></tbody>
+      </table>
+    </section>
+
+    <section class="totals">
+      <p><strong>Subtotal:</strong> $<span id="subtotal">0.00</span></p>
+      <p><strong>Discount:</strong> $<span id="discount">0.00</span></p>
+      <p><strong>Tax (15%):</strong> $<span id="tax">0.00</span></p>
+      <p class="grand-total"><strong>Total:</strong> $<span id="grandTotal">0.00</span></p>
+    </section>
+
+    <button class="print-btn" onclick="window.print()">Print Invoice</button>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer"><div class="container"><p>&copy; 2025 FitFemme Gear</p></div></footer>
+
+  <script src="invoice.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+/* checkout.css - checkout layout + form styling */
+.checkout-main { max-width:1100px; 
+  margin:36px auto;
+   display:flex; 
+   gap:28px; 
+   flex-wrap:wrap; }
+.summary, .shipping-form 
+{ background:white;
+   padding:18px; 
+   border-radius:10px; 
+   flex:1 1 320px; }
+.summary h2, .shipping-form h2 
+{ color:#e6007e; 
+  margin-bottom:8px; }
+.shipping-form label 
+{ display:block; 
+  margin:8px 0 4px;
+   font-weight:600; }
+.shipping-form input 
+{ width:100%; 
+  padding:10px; 
+  border:1px solid #ddd;
+   border-radius:6px; 
+   margin-bottom:10px; }
+.shipping-form button 
+{ padding:10px 14px; 
+  border-radius:6px; 
+  border:none; 
+  cursor:pointer; }
+
+.shipping-form .confirm 
+{ background:#28a745;
+   color:#fff; }
+.shipping-form .cancel
+ { background:#dc3545; 
+  color:#fff; 
+  margin-left:8px; }
+@media (max-width:700px)
+{ .checkout-main
+  { flex-direction:column; } 
+}

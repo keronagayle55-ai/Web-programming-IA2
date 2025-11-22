@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitFemme Gear | Home</title>
+
+  <!-- Global shared stylesheet used across all pages -->
+  <link rel="stylesheet" href="global.css" />
+</head>
+
+<body>
+
+  <!-- 
+       HEADER SECTION
+       Displays the website title on every page for branding.
+   -->
+  <header class="header">
+    <div class="container">
+      <h1>FitFemme Gear</h1>
+    </div>
+  </header>
+
+  <!-- 
+       NAVIGATION BAR
+       Provides main page links. Using consistent nav improves UX.
+       aria-label improves screen reader accessibility.
+   -->
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="home.html">
+        <img src="newlogo.png" alt="FitFemme Gear Logo" class="logo" height="60">
+      </a>
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="login.html">Login</a>
+    <a href="register.html">Register</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+
+  <!-- 
+       HERO SECTION
+       Key marketing area with call-to-action directing users to shop.
+       Uses gradient background + clear message about brand identity.
+   -->
+  <section class="hero" role="region" aria-label="Homepage introduction">
+    <div class="container">
+      <h2>Empowering Women Through Fitness</h2>
+      <p>Shop stylish, bold and high-performance activewear designed for every body.</p>
+
+      <!-- CTA (Call To Action) button sends users directly to the cart page -->
+      <button class="cta" onclick="location.href='cart.html'">Shop Now</button>
+    </div>
+  </section>
+
+  <!-- 
+       FEATURED PRODUCTS
+       Product cards are structured for easy JavaScript hooking.
+       Each card uses data-id, data-name, data-price for cart.js.
+   -->
+  <!-- products -->
+<main class="product-section">
+
+    <h2 class="section-title">Featured Products</h2>
+
+    <div class="products-container">
+
+        <!-- sports bra -->
+        <div class="product-card">
+            <img src="blackbra.png" alt="Sports Bra Black" width="50" height="100">
+   
+            <h3>Sports Bra - Black</h3>
+            <p class="price">$45</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="pinkbra.png" alt="Sports Bra Pink">
+            <h3>Sports Bra - Pink</h3>
+            <p class="price">$45</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="coffeebra.png" alt="Sports Bra Blue">
+            <h3>Sports Bra - Blue</h3>
+            <p class="price">$45</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- leggings -->
+        <div class="product-card">
+            <img src="leggingsblack.png" alt="Black Leggings">
+            <h3>High-Waist Leggings - Black</h3>
+            <p class="price">$60</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="leggingspurple.png" alt="Purple Leggings">
+            <h3>High-Waist Leggings - Purple</h3>
+            <p class="price">$60</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="leggingsgrey.png" alt="Grey Leggings">
+            <h3>High-Waist Leggings - Grey</h3>
+            <p class="price">$60</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- shorts -->
+        <div class="product-card">
+            <img src="shorts3.png" alt="Gym Shorts Black">
+            <h3>Gym Shorts - Black</h3>
+            <p class="price">$30</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="shorts2.png" alt="Gym Shorts Blue">
+            <h3>Gym Shorts - Blue</h3>
+            <p class="price">$30</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="short1.png" alt="Gym Shorts Pink">
+            <h3>Gym Shorts - Miami Pink</h3>
+            <p class="price">$30</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- waist trainer -->
+        <div class="product-card">
+            <img src="blackband.png" alt="Waist Trainer Black">
+            <h3>Waist Trainer - Black</h3>
+            <p class="price">$35</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="pinkband.png" alt="Waist Trainer Pink">
+            <h3>Waist Trainer - Pink</h3>
+            <p="price">$35</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- crop tees -->
+        <div class="product-card">
+            <img src="whitetop.png" alt="Crop Tee White">
+            <h3>Bra Tank - White</h3>
+            <p class="price">$25</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="blacktop.png" alt="Crop Tee Black">
+            <h3>Bra Tank - Black</h3>
+            <p class="price">$25</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- gloves -->
+        <div class="product-card">
+            <img src="blackcloves.png" alt="Workout Gloves Black">
+            <h3>Workout Gloves - Black</h3>
+            <p class="price">$20</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="redcloves.png" alt="Workout Gloves Red">
+            <h3>Workout Gloves - Red</h3>
+            <p class="price">$20</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- sweatpants -->
+        <div class="product-card">
+            <img src="greysweatpants.png" alt="Sweatpants Grey">
+            <h3>Sweatpants - Grey</h3>
+            <p class="price">$40</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="blacksweatpants.png" alt="Sweatpants Black">
+            <h3>Sweatpants - Black</h3>
+            <p class="price">$40</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- sweat tops -->
+        <div class="product-card">
+            <img src="greysweattop.png" alt="Sweat Top Grey">
+            <h3>Sweat Top - Grey</h3>
+            <p class="price">$45</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="blacksweattop.png" alt="Sweat Top Black">
+            <h3>Sweat Top - Black</h3>
+            <p class="price">$45</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- jackets set-->
+        <div class="product-card">
+            <img src="pinkset.png" alt="Jacket Set Pink">
+            <h3>Jacket Set - Pink</h3>
+            <p class="price">$70</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <img src="blueset.png" alt="Jacket Set Navy">
+            <h3>Jacket Set - Navy</h3>
+            <p class="price">$70</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+        <!-- gym bags -->
+        <div class="product-card">
+            <img src="blackgymbag.png" alt="Gym Bag Black">
+            <h3>Gym Bag - Black</h3>
+            <p class="price">$55</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+        
+        <div class="product-card">
+            <img src="pinkgymbag.png" alt="Gym Bag Pink">
+            <h3>Gym Bag - Pink</h3>
+            <p class="price">$55</p>
+            <button class="add-btn">Add to Cart</button>
+        </div>
+
+    </div>
+</main>
+
+  <!-- 
+       FOOTER
+       Appears on all pages. Reinforces brand identity.
+   -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2025 FitFemme Gear | Designed by Kerona Gayle</p>
+    </div>
+  </footer>
+
+  <!-- JS: Handles add-to-cart functionality across all pages -->
+  <script src="cart.js"></script>
+
+</body>
+</html>
+
+
+
+

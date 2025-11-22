@@ -1,0 +1,42 @@
+/* header */
+header {
+    background-color: #e6007e; 
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+    font-size: 1.8rem;
+    font-weight: bold;
+  }
+  
+
+.aboutus-container {
+    width: 80%;
+    max-width: 900px;
+    background-color: #ffe2f2;
+    margin: 50px auto;
+    padding: 40px;
+    border-radius: 10px;
+  }
+  
+  .aboutus-container h2 {
+    text-align: center;
+    color: #e6007e;
+    margin-bottom: 20px;
+  }
+  
+  .aboutus-container h3 {
+    margin-top: 20px;
+  }
+  
+  .aboutus-container a {
+    color: #e6007e;
+  }
+  /* footer */
+  footer {
+    background-color: #e6007e;
+    color: white;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9rem;
+    margin-top: 40px;
+  }

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cart | FitFemme Gear</title>
+
+  <!-- shared + cart specific CSS -->
+  <link rel="stylesheet" href="Cart.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container"><h1>Your Cart</h1></div>
+  </header>
+
+  <!-- Nav -->
+  <nav class="navbar" aria-label="Main navigation">
+    <a href="home.html">Home</a>
+    <a href="aboutus.html">About Us</a>
+    <a href="cart.html">Cart</a>
+    <a href="checkout.html">Checkout</a>
+  </nav>
+
+  <!-- Main cart area:
+       - tbody (id="cart-body") is populated dynamically by cart.js
+       - summary shows subtotal/discount/tax/total live updates -->
+  <main class="container" id="cart-page">
+    <table class="cart-table" aria-describedby="cart-summary">
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Price ($)</th>
+          <th>Quantity</th>
+          <th>Subtotal ($)</th>
+          <th>Discount ($)</th>
+          <th>Tax ($)</th>
+          <th>Total ($)</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="cart-body">
+        <!-- Rows rendered by cart.js -->
+      </tbody>
+    </table>
+
+    <!-- Summary box updated by cart.js; aria-live announces changes to assistive tech -->
+    <aside id="cart-summary" class="cart-summary" aria-live="polite">
+      <p>Subtotal: $<span id="summary-subtotal">0.00</span></p>
+      <p>Discount: $<span id="summary-discount">0.00</span></p>
+      <p>Tax: $<span id="summary-tax">0.00</span></p>
+      <p><strong>Total: $<span id="summary-grandtotal">0.00</span></strong></p>
+
+      <!-- Proceed button validates cart before navigating to checkout -->
+      <button id="proceed-checkout">Proceed to Checkout</button>
+    </aside>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container"><p>&copy; 2025 FitFemme Gear</p></div>
+  </footer>
+
+  <!-- Cart behavior -->
+  <script src="cart.js"></script>
+</body>
+</html>
